@@ -18,3 +18,43 @@ GO
 RECONFIGURE;  
 GO  
 ```
+
+**Kill All Connections**
+```
+USE master;
+GO
+ALTER DATABASE DBNAME
+SET SINGLE_USER
+WITH ROLLBACK IMMEDIATE;
+ALTER DATABASE DBNAME
+SET MULTI_USER;
+GO 
+```
+
+**Get SP definition**
+```
+EXEC sp_helptext N'dbname.dbo.SPName';
+```
+```
+SELECT *
+FROM sys.Tables
+GO
+sp_columns [table]
+sp_help [table]
+exec sp_stored_procedures 'a%'
+exec sp_stored_procedures @sp_name = 'a%'
+```
+
+**Create DB, Tables and Login**
+```
+create database dbname;
+use dbname;
+create table account( email varchar(64) primary key, pass varchar(32) not null);
+create login dbname_usr with password='pass', default_database=dbname;
+alter login dbname_usr enable;
+grant control to dbname_usr;
+ALTER AUTHORIZATION ON DATABASE::dbname TO dbname_usr;
+```
+
+
+
