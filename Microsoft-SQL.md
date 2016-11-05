@@ -1,4 +1,5 @@
 - [[Export all logins SP]]
+- [Export all logins](https://github.com/lvarela/wiki/blob/master/mssql_export-logins.sql)
 
 
 
