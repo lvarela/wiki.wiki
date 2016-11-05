@@ -3,6 +3,7 @@
 - [sp_who3](https://github.com/lvarela/mssql/blob/master/sp_who3.sql)
 - [Backup all DBs](https://github.com/lvarela/mssql/blob/master/backup_all_dbs.sql)
 - [Kill sleeping](https://github.com/lvarela/mssql/blob/master/kill_sleeping.sql)
+- [Get table sizes](https://github.com/lvarela/mssql/blob/master/get_table_sizes.sql)
 
 
 **Single User**
