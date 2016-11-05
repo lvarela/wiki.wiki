@@ -9,6 +9,18 @@
 ALTER DATABASE [dbname] SET SINGLE_USER WITH NO_WAIT
 ```
 
+**sqlcmd restore**
+```
+[full cmd]
+sqlcmd -E  -Q "RESTORE DATABASE [DBname] FROM DISK='C:\backup\dbbk\backup\DBname.bak' with replace, move 'DBname' to 'C:\Program Files (x86)\Microsoft SQL Server\MSSQL12.SQLEXPRESS\MSSQL\DATA\DBname.mdf', move 'DBname_log' to 'C:\Program Files (x86)\Microsoft SQL Server\MSSQL12.SQLEXPRESS\MSSQL\DATA\DBname_log.ldf'" 
+
+[using a file]
+sqlcmd -S localhost -i C:\scripts\restore.sql  -o C:\scripts\restore.log
+
+```
+
+
+
 **Activate xp_cmdshell**
 ```
 -- To allow advanced options to be changed.  
