@@ -1,6 +1,6 @@
-- [[Export all logins SP]]
-- [Export all logins](https://github.com/lvarela/wiki/blob/master/mssql_export-logins.sql)
 
+- [Export all logins](https://github.com/lvarela/mssql/blob/master/export_logins.sql)
+- [Export all logins](https://github.com/lvarela/mssql/blob/master/sp_who3.sql)
 
 
 **Single User**
