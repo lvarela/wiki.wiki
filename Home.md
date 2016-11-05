@@ -1,6 +1,4 @@
 
-[[Microsoft SQL]]
-
-[[LXD]]
-
-[[Lets Encrypt]]
+- [[Microsoft SQL]]
+- [[LXD]]
+- [[Lets Encrypt]]
