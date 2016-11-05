@@ -37,6 +37,22 @@ SET MULTI_USER;
 GO 
 ```
 
+**Backup/Restore from a share**
+```
+EXEC sp_configure 'show advanced options', 1
+GO
+RECONFIGURE
+GO
+EXEC sp_configure 'xp_cmdshell', 1
+GO
+RECONFIGURE
+GO
+EXEC xp_cmdshell 'NET USE K: \\sharename\backup pass /USER:username'
+restore database [dbname] from disk = 'k:\dbname.bak'
+```
+
+
+
 **Get SP definition**
 ```
 EXEC sp_helptext N'dbname.dbo.SPName';
