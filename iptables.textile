@@ -1,14 +1,14 @@
 
 *nat (lxc)*
 <pre>
-iptables -t nat -A PREROUTING -i eth0 -p tcp --dport 2221 -j DNAT --to 10.27.172.45:22
+iptables -t nat -A PREROUTING -i eth0 -p tcp --dport 2221 -j DNAT --to 10.99.99.99:22
 </pre>
 
 
 <pre>
-iptables -A FORWARD -p tcp -d 10.27.172.45 --dport 30865 -m state --state NEW,ESTABLISHED,RELATED -j ACCEPT
+iptables -A FORWARD -p tcp -d 10.99.99.99 --dport 30865 -m state --state NEW,ESTABLISHED,RELATED -j ACCEPT
 iptables -A FORWARD -i lxcbr0 -j ACCEPT
-iptables -t nat -A OUTPUT -p tcp -o lo --dport 30865 -j DNAT --to-destination 10.27.172.45:30865
+iptables -t nat -A OUTPUT -p tcp -o lo --dport 30865 -j DNAT --to-destination 10.99.99.99:30865
 </pre>
 *list nat*
 <pre>
