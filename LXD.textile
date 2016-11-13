@@ -1,6 +1,5 @@
 
-" https://insights.ubuntu.com/2016/03/22/lxd-2-0-your-first-lxd-container/": https://insights.ubuntu.com/2016/03/22/lxd-2-0-your-first-lxd-container/
-
+https://insights.ubuntu.com/2016/03/22/lxd-2-0-your-first-lxd-container/
 
 *install*
 
