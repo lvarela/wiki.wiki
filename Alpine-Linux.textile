@@ -1,0 +1,16 @@
+*tinyssh*
+<pre>
+server_opts="-HRDl0 0.0.0.0 ${PORT} $daemon ${OPTIONS} -x sftp=/usr/lib/ssh/sftp-server $keydir"
+</pre>
+
+*services*
+
+<pre>
+rc-update add service
+rc-update del service
+</pre>
+
+*csync2*
+<pre>
+apk add sqlite-dev
+</pre>
