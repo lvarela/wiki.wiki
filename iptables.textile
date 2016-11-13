@@ -1,0 +1,34 @@
+
+*nat (lxc)*
+<pre>
+iptables -t nat -A PREROUTING -i eth0 -p tcp --dport 2221 -j DNAT --to 10.27.172.45:22
+</pre>
+
+
+<pre>
+iptables -A FORWARD -p tcp -d 10.27.172.45 --dport 30865 -m state --state NEW,ESTABLISHED,RELATED -j ACCEPT
+iptables -A FORWARD -i lxcbr0 -j ACCEPT
+iptables -t nat -A OUTPUT -p tcp -o lo --dport 30865 -j DNAT --to-destination 10.27.172.45:30865
+</pre>
+*list nat*
+<pre>
+iptables -t nat -L
+</pre>
+
+*delete rule*
+<pre>
+iptables -t nat -D PREROUTING 2
+</pre>
+
+*Save iptables*
+<pre>
+apt install iptables-persistent 
+invoke-rc.d netfilter-persistent save
+iptables-save > /etc/iptables/rules.v4
+</pre>
+
+*Restoring (after edinting manually)*
+<pre>
+sudo iptables-restore < /etc/iptables/rules.v4
+</pre>
+
