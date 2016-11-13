@@ -1,0 +1,51 @@
+h1. LXD
+
+https://insights.ubuntu.com/2016/03/22/lxd-2-0-your-first-lxd-container/
+
+
+*install*
+
+<pre>
+sudo lxd init
+lxc remote add lxc-org images.linuxcontainers.org
+lxc image copy lxc-org:/ubuntu/xenial/i386 local: --alias=xenial-x86
+lxc launch xenial-x86 cdn102
+lxc exec cdn102 bash
+</pre>
+
+
+*reconfigure bridge*
+<pre>
+sudo dpkg-reconfigure -p medium lxd
+</pre>
+
+*Definitions*
+<pre>
+/var/lib/lxd/containers/
+</pre>
+
+*Remote*
+<pre>
+lxc config set core.https_address [::]:8443
+lxc config set core.trust_password something-secure
+lxc remote add foo 1.2.3.4
+</pre>
+
+*static ip*
+<pre>
+vim /etc/network/interfaces
+auto eth0
+iface eth0 inet static
+        address 10.43.74.160
+        netmask 255.255.255.0
+        gateway 10.43.74.1
+        dns-nameserver 8.8.8.8
+</pre>
+
+<pre>
+iptables -t nat -A PREROUTING -p tcp -i eth0 --dport 2223 -j DNAT --to 192.168.1.9:22
+iptables -t nat -A PREROUTING -p tcp -i eth0 --dport 8080 -j DNAT --to 192.168.1.9:80
+ 
+View rules:
+iptables -t nat -L -n -v
+</pre>
