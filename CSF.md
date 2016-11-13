@@ -1,3 +1,4 @@
+```
 yum install perl-libwww-perl unzip bind-utils perl-Net-SSLeay
 cd /tmp
 wget  http://www.configserver.com/free/csf.tgz
@@ -7,3 +8,4 @@ cd  csf
 rm -rf /tmp/csf
 rm /tmp/csf.tgz
 sudo /etc/csf/csftest.pl
+```
