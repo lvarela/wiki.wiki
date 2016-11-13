@@ -5,3 +5,4 @@
 - [[csync2]]
 - [[Alpine Linux]]
 - [[iptables]]
+- [[sqsh]]
