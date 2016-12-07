@@ -8,5 +8,6 @@
 - [[sqsh]]
 - [[btrfs]]
 - [[CSF]]
+- [[RHEL/CentOS 7]]
 
 - [[Useful commands]]
