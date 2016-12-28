@@ -1,7 +1,7 @@
 ```
 yum install perl-libwww-perl unzip bind-utils perl-Net-SSLeay
 cd /tmp
-wget  http://www.configserver.com/free/csf.tgz
+wget  https://download.configserver.com/csf.tgz
 tar zxvf csf.tgz
 cd  csf
 ./install.sh
