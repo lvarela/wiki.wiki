@@ -9,3 +9,4 @@ rm -rf /tmp/csf
 rm /tmp/csf.tgz
 sudo /etc/csf/csftest.pl
 ```
+[CentOS 7 install](https://www.vultr.com/docs/setup-csf-on-centos-7)
