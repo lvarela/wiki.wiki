@@ -1,8 +1,11 @@
 [[Fix Problems]]
 
 ```
-force sync from a master
+force sync from a master (small number of files):
 csync2 -xr
+For big directories or big files:
+csync2 -Bxr 
+
 
 sync DBs
 csync2 -cr /
