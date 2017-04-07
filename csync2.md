@@ -1,6 +1,6 @@
 [[Fix Problems]]
 
-*Important*
+**Important**
 If updating many files (only upload in batches of 500-1000 at a time):
 1. Disable all cron entries for csync2 -x
 2. Copy all files to source
