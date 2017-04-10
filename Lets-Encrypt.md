@@ -4,3 +4,17 @@
 letsencrypt renew
 DOMAIN='domainname.com' sudo -E bash -c 'cat /etc/letsencrypt/live/$DOMAIN/fullchain.pem /etc/letsencrypt/live/$DOMAIN/privkey.pem > /etc/haproxy/certs/$DOMAIN.pem'
 ```
+
+**Windows**
+
+web.config for C:\inetpub\wwwroot\.well-known\acme-challenge
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+    <system.webServer>
+        <staticContent>
+            <mimeMap fileExtension="." mimeType="text/plain" />
+        </staticContent>
+    </system.webServer>
+</configuration>
+```
