@@ -6,6 +6,13 @@
 - [Get table sizes](https://github.com/lvarela/mssql/blob/master/get_table_sizes.sql)
 - [[Reboot log shipping servers procedure]]
 
+**backup log with date/seconds**
+```
+DECLARE @file varchar(200)
+SELECT @file='d:\dbname_' + REPLACE(convert(nvarchar(20),GetDate(),120),':','-') + '.trn'
+BACKUP log dbname TO DISK = @file
+```
+
 
 **Single User**
 ```
