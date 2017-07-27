@@ -10,5 +10,6 @@
 - [[btrfs]]
 - [[CSF]]
 - [[RHEL/CentOS 7]]
+- [[rkhunter]]
 
 - [[Useful commands]]
