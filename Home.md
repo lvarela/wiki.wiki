@@ -6,10 +6,11 @@
 - [[Backup related]]
 - [[Alpine Linux]]
 - [[iptables]]
-- [[sqsh]]
+- [[WordPress]]
 - [[btrfs]]
 - [[CSF]]
 - [[RHEL/CentOS 7]]
 - [[rkhunter]]
+- [[sqsh]]
 
 - [[Useful commands]]
