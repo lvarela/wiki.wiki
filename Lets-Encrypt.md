@@ -7,6 +7,13 @@ DOMAIN='domainname.com' sudo -E bash -c 'cat /etc/letsencrypt/live/$DOMAIN/fullc
 
 **Windows**
 
+```
+cd \letsencrypt
+letsencrypt --renew --forcerenewal
+After, select cert in IIS
+```
+
+
 web.config for C:\inetpub\wwwroot\.well-known\acme-challenge
 ```
 <?xml version="1.0" encoding="UTF-8"?>
