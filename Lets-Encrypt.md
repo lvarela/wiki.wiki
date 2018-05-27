@@ -11,6 +11,12 @@ RewriteEngine On
 RewriteRule ^.well-known - [L]
 ```
 
+**Force HTTPS**
+```
+RewriteEngine On 
+RewriteCond %{SERVER_PORT} 80 
+RewriteRule ^(.*)$ https://www.example.com/$1 [R=301,L]
+```
 
 
 **Windows**
