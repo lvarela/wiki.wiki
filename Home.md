@@ -11,6 +11,6 @@
 - [[CSF]]
 - [[RHEL/CentOS 7]]
 - [[rkhunter]]
+- [[SSHFP]]
 - [[sqsh]]
-
 - [[Useful commands]]
