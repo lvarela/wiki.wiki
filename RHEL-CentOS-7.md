@@ -1,5 +1,5 @@
 
-**Tomcat 8.5 node prep**
+**Tomcat install**
 ```
 install tomcat on /opt/tomcat
 groupadd tomcat
