@@ -11,6 +11,32 @@ usermod -a -G tomcat myuser
 vim /etc/systemd/system/tomcat85.service
 ```
 
+```
+[Unit]
+Description=Tomcat
+After=network.target
+
+[Service]
+User=tomcat
+WorkingDirectory=/opt/tomcat
+Environment=JRE_HOME=/usr/lib/jvm/jre
+Environment=JAVA_HOME=/usr/lib/jvm/jre
+Environment=CATALINA_HOME=/opt/tomcat
+Environment=CATALINE_BASE=/opt/tomcat
+Environment='CATALINA_OPTS=-Dfile.encoding=ISO-8859-1'
+Environment='JAVA_OPTS=-server -Xms512M -Xmx1G -Djava.awt.headless=true -Djava.security.egd=file:/dev/./urandom  -XX:+UseConcMarkSweepGC -Djava.net.preferIPv4Stack=true -Dsun.net.inetaddr.ttl=0'
+ExecStart=/opt/tomcat/bin/catalina.sh run
+ExecStop=/opt/tomcat/bin/shutdown.sh
+SyslogIdentifier=tomcat-%i
+
+[Install]
+WantedBy=multi-user.target
+```
+
+
+
+
+
 
 
 **SELinux: alternate ssh port**
