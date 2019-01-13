@@ -1,4 +1,9 @@
 
+
+### Check for sec updates
+`yum --security check-update`
+
+
 **Tomcat install**
 ```
 install tomcat on /opt/tomcat
