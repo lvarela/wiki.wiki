@@ -6,6 +6,10 @@
 - [Get table sizes](https://github.com/lvarela/mssql/blob/master/get_table_sizes.sql)
 - [[Reboot log shipping servers procedure]]
 
+**Shrink log file**
+'DBCC SHRINKFILE (dbname_log,1)'
+
+
 **backup log with date/seconds**
 ```
 DECLARE @file varchar(200)
