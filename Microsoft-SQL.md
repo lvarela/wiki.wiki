@@ -7,7 +7,7 @@
 - [[Reboot log shipping servers procedure]]
 
 **Shrink log file**
-'DBCC SHRINKFILE (dbname_log,1)'
+`DBCC SHRINKFILE (dbname_log,1)`
 
 
 **backup log with date/seconds**
