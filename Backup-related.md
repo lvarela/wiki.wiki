@@ -1,5 +1,5 @@
 
-**Backup LVM volume to remote server (usefull for KVM VMs)**
+**Backup LVM volume to remote server (useful for KVM VMs)**
 ```
 lvcreate -L10G -s -n /dev/vglvm/kvm001_img_snapshot /dev/vglvm/kvm001_img
 
