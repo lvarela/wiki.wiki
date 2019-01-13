@@ -1,3 +1,20 @@
+
+**Backup LVM volume to remote server (usefull for KVM VMs)**
+```
+lvcreate -L10G -s -n /dev/vglvm/kvm001_img_snapshot /dev/vglvm/kvm001_img
+
+# gzipped file
+dd if=/dev/vglvm/kvm001_img_snapshot bs=4096 | ssh name@backup.myserver.com 'gzip -c > /home/backup/kvm001_img.gz'
+
+#full image
+dd if=/dev/vglvm/kvm001_img_snapshot bs=4096 | ssh -C name@backup.myserver.com 'dd of=/home/backup/kvm001_img bs=4096'
+
+lvremove -f /dev/vglvm/kvm001_img_snapshot
+
+
+```
+
+
 **Duplicity**
 
 ```
