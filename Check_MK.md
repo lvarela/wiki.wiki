@@ -10,6 +10,9 @@ set smtp-auth=login
 set ssl-verify=ignore
 
 ```
+### check_http (Check using hostname)
+In config put $HOSTNAME$ on Virtual Host textbox.
+
 
 ### Confugure Client 
 
