@@ -3,8 +3,8 @@
 ### Check for sec updates
 `yum --security check-update`
 
-### Fix (Booting from Hard Disk) Error
-#### KVM Guest cannot boot
+#### Fix (Booting from Hard Disk...) Error
+#### or KVM Guest cannot boot
 ```
 1. Boot from centos cd (iso)
 2. Select Troubleshooting
