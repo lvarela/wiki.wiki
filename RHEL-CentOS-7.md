@@ -3,6 +3,19 @@
 ### Check for sec updates
 `yum --security check-update`
 
+### Fix (Booting from Hard Disk) Error
+### KVM Guest cannot boot
+```
+1. Boot from centos cd (iso)
+2. Select Troubleshooting
+3. chroot /mnt/sysimage
+4. /sbin/grub2-install /dev/vda
+5. exit
+6. init 6
+7. The boot process can take a while
+```
+
+
 
 **Tomcat install**
 ```
