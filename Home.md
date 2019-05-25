@@ -12,6 +12,7 @@
 - [[btrfs]]
 - [[CSF]]
 - [[RHEL/CentOS 7]]
+- [[KVM]]
 - [[rkhunter]]
 - [[SSHFP]]
 - [[sqsh]]
