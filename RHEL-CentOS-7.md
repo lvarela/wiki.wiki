@@ -13,6 +13,7 @@
 5. exit
 6. init 6
 7. The boot process can take a while
+8. After booting run grub2-mkconfig -o /boot/grub2/grub.cfg
 ```
 
 
