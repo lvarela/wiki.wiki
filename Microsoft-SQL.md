@@ -7,6 +7,7 @@
 - [[Reboot log shipping servers procedure]]
 
 **Shrink log file**
+`USE dbname`
 `DBCC SHRINKFILE (dbname_log,1)`
 
 
