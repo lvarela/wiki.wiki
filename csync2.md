@@ -1,3 +1,5 @@
+**All hosts need the same librsync version**
+
 [[Fix Problems]]
 
 **Important**
