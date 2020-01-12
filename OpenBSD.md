@@ -15,9 +15,12 @@ doas disklabel -R sd3 layout
 rm layout
 #sd5 is the raid and sd3a is the new drive partition
 doas bioctl -R /dev/sd3a sd5
+```
 
 
-
-
-
+### X11 Fonts
+```
+#Install TFT font
+Copy fonts to usr/X11R6/lib/X11/fonts/TFT/
+doas /usr/X11R6/bin/fc-cache -v
 ```
