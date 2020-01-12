@@ -1,0 +1,23 @@
+### Disk Operations
+
+```
+#get disk names
+sysctl hw.disknames
+
+#get raid info
+doas bioctl softraid0
+
+#rebuild raid 
+#sd2 is the good drive
+doas disklabel sd2 > layout  
+#sd3 is the new drive
+doas disklabel -R sd3 layout
+rm layout
+#sd5 is the raid and sd3a is the new drive partition
+doas bioctl -R /dev/sd3a sd5
+
+
+
+
+
+```
