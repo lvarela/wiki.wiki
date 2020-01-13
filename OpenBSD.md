@@ -21,6 +21,6 @@ doas bioctl -R /dev/sd3a sd5
 ### X11 Fonts
 ```
 #Install TFT font
-Copy fonts to /usr/X11R6/lib/X11/fonts/TFT/
+Copy fonts to /usr/X11R6/lib/X11/fonts/TTF/
 doas /usr/X11R6/bin/fc-cache -v
 ```
