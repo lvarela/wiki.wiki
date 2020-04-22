@@ -1,5 +1,5 @@
 
-**Copy SSH public key to server
+**Copy SSH public key to server**
 ```
 cat ~/.ssh/id_rsa.pub | ssh $1 -p $2 "mkdir -p ~/.ssh && cat >> ~/.ssh/authorized_keys"
 ```
