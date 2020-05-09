@@ -1,0 +1,29 @@
+
+## aws-cli
+
+### ~/.aws/config Scaleway example
+```
+[plugins]
+endpoint = awscli_plugin_endpoint
+
+[default]
+region = fr-par
+
+s3 =
+  endpoint_url = https://s3.fr-par.scw.cloud
+  signature_version = s3v4
+  multipart_threshold = 50MB
+  multipart_chunksize = 25MB
+s3api =
+  endpoint_url = https://s3.fr-par.scw.cloud
+
+cli_history = enabled
+```
+
+### ~/.aws/credentials
+```
+[default]
+aws_access_key_id = 
+aws_secret_access_key = 
+```
+
