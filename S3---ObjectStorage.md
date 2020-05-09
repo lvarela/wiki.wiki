@@ -26,4 +26,8 @@ cli_history = enabled
 aws_access_key_id = 
 aws_secret_access_key = 
 ```
+### Commands
+```
+ aws s3 cp file.tar.gz s3://container/ --storage-class GLACIER
+```
 
