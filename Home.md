@@ -14,6 +14,7 @@
 - [[CSF]]
 - [[RHEL/CentOS 7]]
 - [[KVM]]
+- [[S3 / ObjectStorage]]
 - [[rkhunter]]
 - [[SSHFP]]
 - [[sqsh]]
