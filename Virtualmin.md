@@ -11,3 +11,13 @@ SSLCompression off
 SSLUseStapling on
 SSLStaplingCache "shmcb:logs/stapling-cache(150000)"
 ```
+
+### Apache gzip
+```
+vi /etc/httpd/conf.d/mod_deflate.conf
+<filesMatch "\.(js|html|css)$">
+    SetOutputFilter DEFLATE
+</filesMatch>
+
+systemctl restart httpd
+```
