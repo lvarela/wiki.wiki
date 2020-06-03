@@ -47,3 +47,22 @@ iptables -t nat -A PREROUTING -p tcp -i eth0 --dport 8080 -j DNAT --to 192.168.1
 View rules:
 iptables -t nat -L -n -v
 </pre>
+
+*Backup (LXD 2.0 way)*
+<pre>
+
+$1 = container name
+$snap = "$1-snap"
+
+lxc snapshot $1 $snap
+lxc publish $1/$snap --alias=$snap
+lxc image export $snap /tmp/$snap-$d.tar.gz
+
+scp /tmp/$snap-$d.tar.gz user@server:
+
+lxc image delete $snap
+lxc delete $1/$snap
+rm -f /tmp/$snap-$d.tar.gz
+
+</pre>
+
