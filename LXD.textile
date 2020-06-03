@@ -48,9 +48,10 @@ View rules:
 iptables -t nat -L -n -v
 </pre>
 
-*Backup (LXD 2.0 way)*
+*Backup / Restore (LXD 2.0 way)*
 <pre>
 
+#Backup
 $1 = container name
 $snap = "$1-snap"
 
@@ -62,6 +63,13 @@ scp /tmp/$snap-$d.tar.gz user@server:
 
 lxc image delete $snap
 lxc delete $1/$snap
+rm -f /tmp/$snap-$d.tar.gz
+
+#Restore
+lxc image import /tmp/$snap-$d.tar.gz --alias=$1
+lxc launch $1 $1
+
+lxc image delete $1
 rm -f /tmp/$snap-$d.tar.gz
 
 </pre>
