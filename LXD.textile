@@ -3,6 +3,33 @@ https://insights.ubuntu.com/2016/03/22/lxd-2-0-your-first-lxd-container/
 
 
 *lxd 3 (20.04)*
+
+**Netplan Example (Host with bridge) Host is a KVM instance**
+<pre>
+network:
+    ethernets:
+        ens18:
+                dhcp4: false
+                dhcp6: false
+    bridges:
+        br0:
+                interfaces: [ens18]
+                addresses: [50.0.0.1/32]
+                routes:
+                   -    scope: link
+                        to: 149.0.0.254/32
+                        via: 0.0.0.0
+                gateway4: 149.0.0.254
+                mtu: 1500
+                nameservers:
+                      addresses: [1.1.1.1, 8.8.8.8]
+                parameters:
+                      stp: true
+                      forward-delay: 4
+                dhcp4: no
+                dhcp6: no
+    version: 2
+</pre>
 <pre>
 
 #Add a bridge as a container interface
@@ -10,7 +37,6 @@ lxc config device add naemon eth0 nic nictype=bridged parent=lxdbr0 name=eth0
 
 #Listen to port on container (forward port)
 lxc config device add mycontainer myport80 proxy listen=tcp:0.0.0.0:80 connect=tcp:127.0.0.1:80
-
 
 </pre>
 
