@@ -1,7 +1,23 @@
 
 https://insights.ubuntu.com/2016/03/22/lxd-2-0-your-first-lxd-container/
 
-*install*
+
+*lxd 3 (20.04)*
+<pre>
+
+#Add a bridge as a container interface
+lxc config device add naemon eth0 nic nictype=bridged parent=lxdbr0 name=eth0
+
+#Listen to port on container (forward port)
+lxc config device add mycontainer myport80 proxy listen=tcp:0.0.0.0:80 connect=tcp:127.0.0.1:80
+
+
+</pre>
+
+
+
+
+*install (lxd 2.0)*
 
 <pre>
 sudo lxd init
@@ -10,8 +26,6 @@ lxc image copy lxc-org:/ubuntu/xenial/i386 local: --alias=xenial-x86
 lxc launch xenial-x86 cdn102
 lxc exec cdn102 bash
 </pre>
-
-
 *reconfigure bridge*
 <pre>
 sudo dpkg-reconfigure -p medium lxd
@@ -71,6 +85,5 @@ lxc launch $1 $1
 
 lxc image delete $1
 rm -f /tmp/$snap-$d.tar.gz
-
 </pre>
 
