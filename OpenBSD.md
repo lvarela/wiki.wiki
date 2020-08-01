@@ -1,5 +1,4 @@
 ### Disk Operations
-
 ```
 #get disk names
 sysctl hw.disknames
@@ -24,3 +23,15 @@ doas bioctl -R /dev/sd3a sd5
 Copy fonts to /usr/X11R6/lib/X11/fonts/TTF/
 doas /usr/X11R6/bin/fc-cache -v
 ```
+
+### Make Java programs work and look good 
+```
+#Execute this before your java app, for ex. in a shell script.
+export _JAVA_OPTIONS='-Dawt.useSystemAAFontSettings=gasp -Dawt.useSystemAAFontSettings=on -Dswing.aatext=true -Dsun.java2d.xrender=true'
+export _JAVA_AWT_WM_NONREPARENTING=1
+```
+ 
+
+
+
+
