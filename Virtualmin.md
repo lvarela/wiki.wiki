@@ -1,3 +1,11 @@
+### Redirect to HTTPS
+
+Below RewriteEngine On (and below lets encrypt handlers)
+```
+ RewriteRule ^/(.*) https://%{HTTP_HOST}/$1 [R]
+```
+
+
 ### Apache SSL config
 
 ```
