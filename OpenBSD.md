@@ -31,7 +31,12 @@ export _JAVA_OPTIONS='-Dawt.useSystemAAFontSettings=gasp -Dawt.useSystemAAFontSe
 export _JAVA_AWT_WM_NONREPARENTING=1
 ```
  
-
+### Run DataGrip (and other Jetbrains apps)
+```
+Just need to add this 2 lines before calling the jar on datagrip.sh
+JAVA_LOCATION="/usr/local/jdk-11"
+JDK="/usr/local/jdk-11"
+```
 
 
 
