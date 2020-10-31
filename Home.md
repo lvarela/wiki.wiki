@@ -1,6 +1,7 @@
 
 - [[Microsoft SQL]]
 - [[OpenBSD]]
+- [[Ubuntu]]
 - [[Virtualmin]]
 - [[Check_MK]]
 - [[LXD]]
