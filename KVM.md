@@ -17,6 +17,12 @@ or copy it directly to SSH
 dd if=/dev/vg/kvm1_snapshot bs=4096 | ssh server 'dd of=/dev/vg/kvm1_remote' bs=4096
 ```
 
+or use zstd
+```
+dd if=/dev/vg/kvm1_snapshot  | zstd -16vT4 | ssh user@server dd of=/home/user/kvm1.zst
+```
+
+
 3. Delete the snapshot
 ```
 lvremove -f /dev/vg/kvm1_snapshot
