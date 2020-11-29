@@ -18,6 +18,11 @@ s3api =
   endpoint_url = https://s3.fr-par.scw.cloud
 
 cli_history = enabled
+
+#deep archive
+[profile db1]
+region=us-east-2
+output=json
 ```
 
 ### ~/.aws/credentials
