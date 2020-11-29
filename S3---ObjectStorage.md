@@ -26,8 +26,10 @@ cli_history = enabled
 aws_access_key_id = 
 aws_secret_access_key = 
 ```
-### Commands
+### Commands / Examples
 ```
  aws s3 cp file.tar.gz s3://container/ --storage-class GLACIER
+
+ aws s3 cp DB.7z s3://db1/ --storage-class DEEP_ARCHIVE --profile db
 ```
 
