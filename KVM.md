@@ -2,7 +2,9 @@
 
 1. Create snapshot
 ```
+virsh suspend vm_name
 lvcreate -L5G -s -n /dev/vg/kvm1_snapshot /dev/vg/kvm1
+virsh resume vmname
 ```
 
 2. Export a gziped VM
