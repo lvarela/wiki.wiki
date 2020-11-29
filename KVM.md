@@ -28,5 +28,19 @@ dd if=/dev/vg/kvm1_snapshot  | zstd -16vT4 | ssh user@server dd of=/home/user/kv
 lvremove -f /dev/vg/kvm1_snapshot
 ```
 
+Example Script
+```
+virsh suspend node1
+lvcreate -L5GB -s -n /dev/vg/node1_s /dev/vg/node1
+virsh resume node1
+dd if=/dev/vg/node1_s  | zstd -16vT4 | ssh user@server dd of=/home/user/node1.zst
+lvremove -f /dev/vg/node1_s
+```
+
+
+
+
+
+
 
 
