@@ -17,10 +17,13 @@ sudo rpm --import http://www.webmin.com/jcameron-key.asc
 sudo dnf install webmin
 ```
 
-
+2. Install Virtualmin
 ```
 # Need the codeready repo (CentOS/RHEL PowerTools repo), we need this for the perl modules, etc
 sudo dnf config-manager --set-enabled ol8_codeready_builder 
+
+sudo dnf install postfix dovecot
+
 
 sudo wget http://software.virtualmin.com/gpl/scripts/install.sh
 
