@@ -1,5 +1,6 @@
 
 - [[Microsoft SQL]]
+- [[mysql replication]]
 - [[OpenBSD]]
 - [[Ubuntu]]
 - [[Oracle Linux]]
