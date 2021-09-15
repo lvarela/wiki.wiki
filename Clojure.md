@@ -13,9 +13,9 @@
       {
       :InvoiceHeader 
        {}
-      :LineItem []}))
+      }))
 
-;Fill the LIneItem array with a collection of maps from another atom
+;Create a new node called LineItem with a map array from another atom
 (swap! myatom assoc :LineItem @line-array)
 
 
