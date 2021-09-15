@@ -2,6 +2,7 @@
 - [[Microsoft SQL]]
 - [[mysql replication]]
 - [[OpenBSD]]
+- [[Clojure]]
 - [[Ubuntu]]
 - [[Oracle Linux]]
 - [[Virtualmin]]
