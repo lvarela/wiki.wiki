@@ -37,4 +37,7 @@
 (defn add-line! [line-item]
    (swap! line-array conj line-item)
 
+;Convert to JSON is ezpz with cheshire
+(println (json/generate-string @myatom))
+
 ```
