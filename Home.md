@@ -2,6 +2,7 @@
 - [[Microsoft SQL]]
 - [[mysql replication]]
 - [[OpenBSD]]
+- [[Proxmox]]
 - [[Clojure]]
 - [[Ubuntu]]
 - [[Oracle Linux]]
