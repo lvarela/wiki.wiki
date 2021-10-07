@@ -1,6 +1,12 @@
 ### Proxmox 6 to 7 on OVH
 
 ```
+#before installing
+
+apt install ifupdown2
+
+#Edit /etc/network/interfaces
+
 auto lo
 iface lo inet loopback
 
