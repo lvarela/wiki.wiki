@@ -1,5 +1,6 @@
 
 - [[Microsoft SQL]]
+- [[Windows Server Core]]
 - [[mysql replication]]
 - [[OpenBSD]]
 - [[Proxmox]]
