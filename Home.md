@@ -1,5 +1,6 @@
 
 - [[Microsoft SQL]]
+- [[mysql]]
 - [[Windows Server Core]]
 - [[mysql replication]]
 - [[OpenBSD]]
