@@ -2,6 +2,7 @@
 - [[Microsoft SQL]]
 - [[mysql]]
 - [[Windows Server Core]]
+- [[HAProxy]]
 - [[mysql replication]]
 - [[OpenBSD]]
 - [[Proxmox]]
