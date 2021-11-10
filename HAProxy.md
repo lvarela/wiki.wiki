@@ -15,7 +15,7 @@ exit $?
 
 ```
 
-** haproxy.conf **
+**haproxy.conf**
 ```
 global
   external-check
