@@ -15,6 +15,19 @@ exit $?
 
 ```
 
+** haproxy.conf **
+```
+global
+  external-check
+
+#on backend
+option external-check
+external-check command /checks-dir/sqlcheck.sh
+
+```
+
+
+
 
 **On SQL Sever add a read-only user for checks**
 ```
