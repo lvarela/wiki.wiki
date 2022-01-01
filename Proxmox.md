@@ -1,6 +1,6 @@
 ### Backup using rclone
 ```
-rclone -v copy /var/lib/vz/dump/$1  oci-s3:kvm4/
+rclone -v copy /var/lib/vz/dump/$1  s3:dirname/
 ```
 
 ### Proxmox 6 to 7 on OVH
