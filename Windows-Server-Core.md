@@ -10,6 +10,21 @@ Enable SMB-in port for file uploads
 dism /Online /Cleanup-Image /StartComponentCleanup
 ```
 
+Install OpenSSH
+```
+[Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls, [Net.SecurityProtocolType]::Tls11, [Net.SecurityProtocolType]::Tls12, [Net.SecurityProtocolType]::S
+sl3
+
+curl -Uri http://chocolatey.org/install.ps1 -UseBasicParsing -OutFile install.ps1
+
+
+choco install openssh
+
+
+ C:\Program Files\OpenSSH-Win64> .\install-sshd.ps1
+```
+
+
 Install SQL Server
 ```
 Setup.exe /qs /ACTION=Install /FEATURES=SQLEngine,Conn /INSTANCENAME=MSSQLSERVER /SQLSVCACCOUNT="<DomainName\UserName>" /SQLSVCPASSWORD="<StrongPassword>" /SQLSYSADMINACCOUNTS="<DomainName\UserName>" /SECURITYMODE=SQL /SAPWD="pass" /AGTSVCACCOUNT="NT AUTHORITY\Network Service" /TCPENABLED=1 /IACCEPTSQLSERVERLICENSETERMS
