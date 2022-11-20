@@ -1,3 +1,11 @@
+### Fix Grub not working on OVH SSD
+```
+lsblk -o NAME,MOUNTPOINT 
+sudo grub-install.real /dev/md2
+sudo grub-install.real /dev/sda2
+sudo grub-install.real /dev/sdb2
+```
+
 ### Backup using rclone
 ```
 rclone -v copy /var/lib/vz/dump/$1  s3:dirname/
